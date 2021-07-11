@@ -35,7 +35,7 @@ Calvin: we should implement some kind of skill component for making things bette
 Alec: fighting game?!
 
 Calvin: Maybe you could have a space in your dream palace with intense activity. It would be like real life all contained in your game.
-- making the game server similar goals as VR/AR without the VR/AR tech. Truly encapsulating reality inside a local game; pokemon go without the smart phones, without the cloud, etc.
+- making the game serve similar goals as VR/AR without the VR/AR tech. Truly encapsulating reality inside a local game; pokemon go without the smart phones, without the cloud, etc.
 
 Alec: a unique way for users to express themselves
 
