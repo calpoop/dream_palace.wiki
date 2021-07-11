@@ -51,6 +51,9 @@ like airbnb for example just keeps on taking on more roles. it just does everyth
 maybe the dream palace will be appealing because of the way that it intentionally does not implement some things (i.e. central server, which in many ways looks very appealing and functional but actually destroys the whole premise)
 
 Calvin: The topology is important. Topology being fancy word for connectedness, and gets me back into holes
+- Outside of graph theory, topology is about manipulating objects without changing the number of holes they have
+- example: a coffee mug is topologically equivalent to a donut since they each only have 1 hole
+
 
 
 
