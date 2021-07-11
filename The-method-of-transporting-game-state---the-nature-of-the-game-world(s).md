@@ -10,3 +10,9 @@ Calvin's idea: every user's unique world is a representation of his/her subjecti
 
 Calvin's idea: maybe not a unique world, but everyone just has their room/house stored locally, and each person only carries
 around his/her own room/house, and somehow through a file transfer with another user, something about the other user's house becomes an artifact or souvenir in the original user's room/house.
+
+Alec's idea: not sure if the game should be "beatable"
+
+Calvin's idea: Maybe there should be some kind of positive reinforcement mechanism for meeting/visiting other users' dream palaces, although not necessarily a win/lose condition. Although being able to win is an interesting idea in this context. Like a racing game sort of, but less of a long race track and more about accumulation.
+- Caveat: not about becoming richer than others, or other more materialistic drives
+
