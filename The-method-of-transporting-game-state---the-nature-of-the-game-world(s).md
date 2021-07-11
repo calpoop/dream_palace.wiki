@@ -22,3 +22,5 @@ Calvin: Yea we can share objects, going back to the souvenir/artifact idea. Mayb
 - follow-up: maybe each object can accumulate a "history" or a story behind it
 - actually, this is becoming pokemon. these objects that level up, it's like trading pokemon. at worst neutral
 
+Alec: Lenses/visual modes that users can transfer. Like "woozy"
+
