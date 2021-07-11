@@ -42,5 +42,6 @@ Alec: a unique way for users to express themselves
 Alec: going outside without going outside
 - +1 from Calvin
 
+Alec: a whole nother way to... BE (pretentious?)
 
 
