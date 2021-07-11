@@ -24,3 +24,7 @@ Calvin: Yea we can share objects, going back to the souvenir/artifact idea. Mayb
 
 Alec: Lenses/visual modes that users can transfer. Like "woozy"
 
+Calvin: the scope could become bigger if we try to include the concept of roads or whatever exists between the palaces. what kind of crazy transportation system would exist in this dream world? Could this be done without a centralized server?
+
+Alec: possible access to a third location as a reward for having interacted with more palaces
+
