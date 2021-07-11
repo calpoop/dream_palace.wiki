@@ -19,4 +19,5 @@ Calvin's idea: Maybe there should be some kind of positive reinforcement mechani
 Alec: easy thing to share is stuff like objects or furniture. question: what is in the dream palace?
 
 Calvin: Yea we can share objects, going back to the souvenir/artifact idea. Maybe the whole thing would work if each user is only responsible for maintaining his/her own dream palace, and the way users interact is by transmitting items/objects.
+- follow-up: maybe each object can accumulate a "history" or a story behind it
 
