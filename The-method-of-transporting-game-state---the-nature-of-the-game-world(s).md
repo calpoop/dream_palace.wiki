@@ -44,4 +44,12 @@ Alec: going outside without going outside
 
 Alec: a whole nother way to... BE (pretentious?)
 
+Calvin: I was discussing with a friend who wants to build a startup: i said that we have an abundance of features
+what we need is something that doesn't just do everything. something something about abundance and scarcity in economies,
+and features is abundant. cloud/centralized stuff has all the features but there's no sense of identity imo.
+like airbnb for example just keeps on taking on more roles. it just does everything. every app does everything.
+maybe the dream palace will be appealing because of the way that it intentionally does not implement some things (i.e. central server, which in many ways looks very appealing and functional but actually destroys the whole premise)
+
+
+
 
