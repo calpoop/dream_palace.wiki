@@ -1,0 +1,12 @@
+Welcome to the dream_palace wiki!
+
+What it is NOT:
+- a centrally hosted MMORPG
+- something that requires 24/7 internet access
+- something that requires account credentials stored externally
+
+
+what it is:
+- a game that contains a unique world built from all the people you have met who also have played the game
+
+
