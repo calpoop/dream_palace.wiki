@@ -8,5 +8,6 @@ What it is NOT:
 
 what it is:
 - a game that contains a unique world built from all the people you have met who also have played the game
+- next level pokemon? what did we all do that worked back then? it was at least as connected, but we all had our privacy as well
 
 
