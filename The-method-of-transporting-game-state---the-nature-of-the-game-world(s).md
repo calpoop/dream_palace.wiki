@@ -16,3 +16,7 @@ Alec's idea: not sure if the game should be "beatable"
 Calvin's idea: Maybe there should be some kind of positive reinforcement mechanism for meeting/visiting other users' dream palaces, although not necessarily a win/lose condition. Although being able to win is an interesting idea in this context. Like a racing game sort of, but less of a long race track and more about accumulation.
 - Caveat: not about becoming richer than others, or other more materialistic drives
 
+Alec: easy thing to share is stuff like objects or furniture. question: what is in the dream palace?
+
+Calvin: Yea we can share objects, going back to the souvenir/artifact idea. Maybe the whole thing would work if each user is only responsible for maintaining his/her own dream palace, and the way users interact is by transmitting items/objects.
+
