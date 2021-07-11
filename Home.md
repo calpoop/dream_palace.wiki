@@ -1,6 +1,6 @@
 Welcome to the dream_palace wiki!
 
-What it is NOT:
+What dream_palace is NOT:
 - a centrally hosted MMORPG
 - something that requires 24/7 internet access
 - something that requires account credentials stored externally
