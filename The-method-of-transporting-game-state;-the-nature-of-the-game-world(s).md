@@ -54,6 +54,7 @@ Calvin: The topology is important. Topology being fancy word for connectedness, 
 - Outside of graph theory, topology is about manipulating objects without changing the number of holes they have
 - example: a coffee mug is topologically equivalent to a donut since they each only have 1 hole
 
+Calvin: I really appreciate you as a friend Alec. Hope u see this some time soon
 
 
 
